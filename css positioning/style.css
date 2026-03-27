@@ -1,0 +1,85 @@
+
+/* 1.Header using "Sticky" Positioning */
+
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    text-align: center;
+
+    position: sticky;
+    top: 0;
+    left: 0;
+    
+    
+}
+
+
+.nav-lists{
+    display: flex;
+    gap: 50px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.lists{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    
+}
+
+
+
+.profile-badge{
+    display: flex;
+}
+
+
+/* 2.Profile icon as relative and badge as absolute positioning */
+.profile-icon img{
+    
+    width: 50px;
+    height: 50px;
+    position: relative;
+
+}
+
+.notification-badge{
+    background-color: red;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    transform: translate(-30px, -10px);
+}
+
+
+/* 3.Hero section with Relative positioning */
+.hero-text{
+    
+    background-color: aquamarine;
+    position: relative;
+    top: 30px;
+    left: 30px;
+
+}
+
+/* 4.Floating chat button on bottom right corner visible throughout scroll */
+.chat-button img{
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
+
+/* 5.Paragraphs with "Static" Positioning */
+.static{
+    position: static;
+    background-color: rgb(188, 166, 209);
+}
+
